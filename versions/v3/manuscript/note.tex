@@ -1,0 +1,150 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Ortega and Peña-Ancavil's hard-square question: a bipartite block obstruction},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Face Yang--Baxter equation; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\face}[4]{\left[\begin{smallmatrix}#1&#2\\#3&#4\end{smallmatrix}\right]}
+\title{Ortega and Pe\~na-Ancavil's hard-square question: a bipartite block obstruction}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{29 November 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We answer the straight-horizontal clause of Ortega and Pe\~na-Ancavil's
+Question~5.2 (arXiv:2611.06780v1, p.~21) affirmatively: their common-support
+obstruction in Corollary~4.2 extends to every straight block of width at
+least three. A single boundary equation allows only the empty internal
+height on one side and makes the other side zero. On bipartite block graphs
+it forces one of three entries to vanish identically, using only vertical
+exclusion in the two row faces.
+\end{abstract}
+
+\section{Block support and the face equation}
+Ortega and Pe\~na-Ancavil prove the obstruction for a two-site horizontal
+block in \cite[Theorem~4.1 and Corollary~4.2]{source}. Their boundary test
+uses a horizontal seam and a vertical pair to force the internal height
+to be empty. Two vertical tests suffice for all straight widths and give
+the following graph criterion.
+
+Let $G=(X,E)$ be a finite graph and let $\mathcal I$ be its independent
+sets, including $0=\varnothing$. An ordered seam $S\subseteq X\times X$
+forbids simultaneous occupations across the left and right blocks:
+write $H(a,b)$ if $(a\times b)\cap S=\varnothing$.
+Write $V(a,b)$ if $a\cap b=\varnothing$; this is the vertical rule
+at corresponding sites. A face $\face{a}{b}{c}{d}$ is admissible if
+$H(a,b),H(c,d),V(a,c),V(b,d)$ all hold. A weight vanishes on every
+inadmissible face; it may vanish at admissible faces as well.
+
+Let $\Omega\subseteq\mathbb C$ be nonempty, open and connected.
+Consider three face families $P,Q,R$ on $\Omega^2$, with each entry
+separately holomorphic. Require only that $P$ and $Q$ vanish whenever
+either column fails $V$; impose no support restriction on $R$.
+We require the ordered face identity
+\cite[Eq.~(2.2)]{source} for every $p,q,r\in\Omega$ and every boundary:
+\begin{align}
+ &\sum_{g\in\mathcal I} P_{pq}\face{f}{g}{a}{b}Q_{pr}\face{e}{d}{f}{g}R_{qr}\face{d}{c}{g}{b}
+ \notag\\
+ &\qquad=\rho(p,q,r)\sum_{g\in\mathcal I} R_{qr}\face{e}{g}{f}{a}Q_{pr}\face{g}{c}{a}{b}P_{pq}\face{e}{d}{g}{c}.
+ \label{eq:yb}
+\end{align}
+Here $\rho$ is nonzero and independent of the boundary. In the usual
+common-support model, $P=Q=R=W$ vanishes on inadmissible faces.
+
+\section{The bipartite criterion}
+\begin{theorem}\label{thm:main}
+Suppose $X=L\sqcup M$ with both $L$ and $M$ independent. If there is
+a vertex $x\in L$ such that $H(L,\{x\})$, then the following three faces
+are admissible, and at least one of their entry functions is identically
+zero on $\Omega^2$:
+\[
+ P_{uv}\face{L}{0}{0}{M},\qquad Q_{uv}\face{0}{L}{L}{0},\qquad
+ R_{uv}\face{L}{\{x\}}{0}{M}.
+\]
+\end{theorem}
+
+\begin{proof}
+Use $(a,b,c,d,e,f)=(0,M,\{x\},L,0,L)$ in \eqref{eq:yb}.
+On the left, $P$ requires $V(g,M)$ and $Q$ requires $V(L,g)$.
+Since $L$ and $M$ partition $X$, only $g=0$ can contribute.
+At $g=0$, each horizontal pair contains an empty set except
+$(L,\{x\})$ in $R$, which is allowed by hypothesis. Each vertical pair
+contains an empty set except $(\{x\},M)$ in $R$, which is disjoint.
+On the right, $P_{pq}\face{0}{L}{g}{\{x\}}$ vanishes for every $g$:
+its right column shares $x$. Consequently the three functions in the
+theorem, denoted by $F,G,J$ in order, satisfy
+$F(p,q)G(p,r)J(q,r)=0$ for all triples.
+
+If none is identically zero, choose a nonzero value of each, at
+$(p_F,q_F),(p_G,r_G),(q_J,r_J)$ respectively. First choose $r$ with
+$G(p_G,r)J(q_J,r)\ne0$; then choose $p$ with $F(p,q_F)G(p,r)\ne0$;
+finally choose $q$ with $F(p,q)J(q,r)\ne0$. Each choice avoids the zero
+sets of two nonzero holomorphic functions of one variable: their
+nonzero sets are open and dense by the identity theorem. This gives a
+triple at which the product is nonzero, a contradiction.
+\end{proof}
+
+\begin{corollary}\label{cor:straight}
+On straight horizontal blocks of every length $k\ge3$, no separately
+holomorphic common-support family satisfying \eqref{eq:yb} contains the
+blocked hard-square weight at any ordered pair. This weight is
+$A^{|a|}B^{|b|}C^{|c|}D^{|d|}$ on admissible faces and zero elsewhere,
+where $A,B,C,D\in\mathbb C^\times$.
+\end{corollary}
+
+\begin{proof}
+Use the path on sites $1,\ldots,k$ and $S=\{(k,1)\}$. The even sites
+form $L$, the odd sites form $M$, and $x=2$ is not a seam target.
+The special weight is nonzero on all three admissible faces, contrary
+to Theorem~\ref{thm:main} with $P=Q=R$.
+\end{proof}
+
+The proof also works at width two, already covered by
+\cite[Corollary~4.2]{source}. For a branched example, take the star with
+three leaves, let $L$ be the leaves, and let the seam consist of one
+ordered pair of distinct leaves. Taking $x$ to be the third leaf meets
+the criterion even though $H(L,L)$ fails.
+The theorem still excludes a single family through the same special
+weight on the larger support of all faces with vertically compatible
+columns. This extends the width-two enlarged-support remark
+after \cite[Corollary~4.2]{source}. It also excludes fixed-role staggered
+weights nonzero on the three selected entries. For the mixed-support
+intertwiner of Question~5.2, the chosen $R$ entry is already forbidden
+because its top row shares $x$, so this test does not rule out those
+intertwiners. Hidden heights and other vertical contact rules are not
+covered.
+
+\paragraph{Proof coverage.}
+The pinned Lean declaration\newline
+\href{https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/StatisticalMechanics/HardCore/HardSquareStraightBlockObstruction.lean#L175}{\texttt{HardSquareStraightBlockObstruction.result}}
+proves Corollary~\ref{cor:straight}. Theorem~\ref{thm:main} is proved
+above. The accompanying finite checker tests its support calculation
+for labeled graphs on at most three vertices and paths of width two
+through sixteen; it does not test the analytic step.
+
+\begin{thebibliography}{9}
+\bibitem{source} G. Ortega and E. Pe\~na-Ancavil,
+\emph{A local Yang--Baxter obstruction for the hard-square model},
+arXiv:2611.06780v1 (4 November 2026).
+\url{https://arxiv.org/abs/2611.06780v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

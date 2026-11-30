@@ -1,0 +1,23 @@
+{
+  "id": "ortega-pena-ancavil-2026-question-5-2-straight",
+  "revision": 3,
+  "problem_ids": [
+    "ortega-pena-ancavil-2026-question-5-2-straight"
+  ],
+  "topic": "The straight horizontal common-support extension of Ortega and Peña-Ancavil's Yang–Baxter obstruction for hard squares",
+  "title": "Ortega and Peña-Ancavil's hard-square question: a bipartite block obstruction",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer the straight-horizontal clause of Ortega and Peña-Ancavil’s Question 5.2 (arXiv:2611.06780v1, p. 21) affirmatively: their common-support obstruction in Corollary 4.2 extends to every straight block of width at least three. A single boundary equation allows only the empty internal height on one side and makes the other side zero. On bipartite block graphs it forces one of three entries to vanish identically, using only vertical exclusion in the two row faces.",
+  "summary": "A bipartite block criterion forces global vanishing of one of three entries and yields the straight hard-square obstruction even on the larger support of vertically compatible columns.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/StatisticalMechanics/HardCore/HardSquareStraightBlockObstruction.lean#L175"
+}

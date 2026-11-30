@@ -5,13 +5,15 @@
 We answer the straight-horizontal clause of Ortega and Peña-Ancavil’s Question 5.2 (arXiv:2611.06780v1, p. 21) affirmatively: their common-support obstruction in Corollary 4.2 extends to every straight block of width at least three. A single boundary equation allows only the empty internal height on one side and makes the other side zero. On bipartite block graphs it forces one of three entries to vanish identically, using only vertical exclusion in the two row faces.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24660921](https://doi.org/10.5281/zenodo.24660921)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24660920](https://doi.org/10.5281/zenodo.24660920)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [ortega-pena-ancavil-2026-question-5-2-straight](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ortega-pena-ancavil-2026-question-5-2-straight?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Ortega and Peña-Ancavil's hard-square question: a bipartite block obstruction. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ortega-pena-ancavil-2026-question-5-2-straight?version=3
+Haobo Ma, Wenlin Zhang (2026). Ortega and Peña-Ancavil's hard-square question: a bipartite block obstruction. Mathesis, version 3. https://doi.org/10.5281/zenodo.24660921
 
 ## Statement progress
 

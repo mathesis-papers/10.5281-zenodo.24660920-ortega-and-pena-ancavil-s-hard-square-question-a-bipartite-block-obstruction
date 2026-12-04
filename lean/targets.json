@@ -37,6 +37,11 @@
         },
         "dependencies": "The written proof first substitutes the six-height boundary from boundary_proof. P on the left tests g against M and Q tests L against g, so disjointness from both classes forces g to be empty. P on the right has right column (L,{x}), which fails vertical compatibility at x. This proves the product-zero identity and the three admissibility assertions. The analytic_proof passage then uses the standard one-variable holomorphic identity theorem. From nonzero witnesses for all three selected functions F, G and J, choose r with G(p_G,r) and J(q_J,r) nonzero, then p with F(p,q_F) and G(p,r) nonzero, then q with F(p,q) and J(q,r) nonzero. In each step the two slices are holomorphic with a known nonzero value, and their open dense nonzero sets intersect in the nonempty connected open domain. These proof steps are deductions from the stated hypotheses. The manuscript credits Ortega and Peña-Ancavil for the ordered equation and the two-site antecedent. It reports that HardSquareStraightBlockObstruction.result at revision 415b701de688bfbb9542c8583b0b16be1608eea8 proves the straight common-support corollary and that the finite checker covers only the support calculation over the reported ranges. The general theorem uses the written argument and standard mathematics without relying on either report. Pinned elaboration of this proposed Lean statement remains unverified.",
         "domains": "The statement ranges over arbitrary finite simple graphs with an arbitrary seam in the ordered Cartesian square of their vertex sets. Finite graphs of every cardinality are represented by the quantified vertex types. Heights are all independent subsets, represented by a subtype of finite subsets and enumerated over its full finite type. The spectral domain is a nonempty open connected subset Ω of ℂ. The complex-valued entries and multiplier use total complex-coordinate functions, with every evaluation and differentiability condition restricted to Ω² or Ω³ as appropriate. Any functions on those domains can be extended arbitrarily outside, for example by zero. The restricted slice conditions are insensitive to that choice. On open Ω, complex differentiability on Ω is precisely holomorphy there.",
+        "evidence": {
+          "audit_sha256": "81f94568c74afc38b2cf7ee49b9b450a5adb2b58239db994dd5846b804b3ea8c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "294a9f204a69ac4f1e0d9a3ba7a0f8b38decb6a847e4667fb6e40918031b6c8a"
+        },
         "nonvacuity": "The manuscript passage anchored by straight_example gives the path on sites 1 through k, the seam {(k,1)}, the even and odd classes, and x=2 as a site outside the seam target. This realizes the graph hypothesis for every k≥3 and also at k=2 as recorded in applications_scope. The star passage in applications_scope gives three leaves in L, the center in M, one seam between distinct leaves, and the third leaf as x. The seam lies in L×L while it avoids L×{x}. The passage in boundary_proof beginning “At $g=0$” checks that the three selected faces really are admissible. The support and face_equation passages also give a direct consistency check for the family assumptions. On Ω=ℂ take P, Q and R all identically zero and ρ identically one. All slices are holomorphic, both vertical rules hold, and every summand in the displayed identity equals zero. For the obstruction application, straight_statement and straight_example explicitly supply a weight nonzero on all three selected admissible faces, because each factor is a nonnegative integral power of a nonzero complex number, including the power zero.",
         "preparer": "9108bbbf3ff5949b187ac86add1a6c9693eb8cce1efb13d6ce23e97675234caf",
         "reviewer": "d5e07a0a6daf0415dacd179030ec554675ea9ca2827a7c8df407ea38cceca622",
@@ -54,7 +59,7 @@
         "revision": "1d985ca0fa4fd31bf5101ee044b8acfbf237a827",
         "sha256": "5bc544998eabe349e125d3aea10f93c3befb349a6a18d017887ca00da85e6bab"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1ff38ac74444e9bc77c8a5af1b5f16a22cc7f0b164a546516e7d22505cb3f06e"
     }
   }

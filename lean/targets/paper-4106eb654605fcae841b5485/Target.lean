@@ -24,7 +24,7 @@ def wishpool_target_prop : Prop := by
           have hj' : j = x := Finset.mem_singleton.mp hj
           subst i
           subst j
-          exact G.loopless x⟩
+          exact G.loopless.irrefl x⟩
       let H : Height → Height → Prop :=
         fun a b => ∀ i ∈ a.val, ∀ j ∈ b.val, (i, j) ∉ S
       let V : Height → Height → Prop :=

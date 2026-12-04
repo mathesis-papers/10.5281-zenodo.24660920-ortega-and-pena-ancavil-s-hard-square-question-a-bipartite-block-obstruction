@@ -71,9 +71,9 @@ private theorem ortega_published_exact_target : wishpool_target_prop := by
   classical
   unfold wishpool_target_prop
   intro X _ G S Ω hΩ hopen hconn
-  intro Independent Height heightFintype emptyHeight singletonHeight
+  intro Independent Height emptyHeight singletonHeight
     H V Admissible Family SeparatelyHolomorphic VerticalVanishing FaceIdentity
-  letI : Fintype Height := heightFintype
+  letI : Fintype Height := Fintype.ofFinite Height
   intro P Q R ρ hPa hQa hRa hP hQ hρ heq L M x hLM hcover hx hseam
   -- The three admissibility checks use the fixed seam and column definitions.
   have hHleft (a : Height) : H emptyHeight a := by

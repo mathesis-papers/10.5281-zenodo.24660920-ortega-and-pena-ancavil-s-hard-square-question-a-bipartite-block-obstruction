@@ -1,12 +1,66 @@
 {
-  "schema": "mathesis.paper-targets.v1",
-  "repository": "mathesis-papers/10.5281-zenodo.24660920-ortega-and-pena-ancavil-s-hard-square-question-a-bipartite-block-obstruction",
-  "branch": "main",
-  "harness_revision": "7eccaaf39cfc136b7ac516f7017cc637c55c3c5f",
   "auto_merge": false,
+  "branch": "main",
   "environment": {
     "lean_toolchain": "leanprover/lean4:v4.35.0",
     "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
   },
-  "targets": {}
+  "harness_revision": "7eccaaf39cfc136b7ac516f7017cc637c55c3c5f",
+  "primary": "paper-4106eb654605fcae841b5485",
+  "repository": "mathesis-papers/10.5281-zenodo.24660920-ortega-and-pena-ancavil-s-hard-square-question-a-bipartite-block-obstruction",
+  "schema": "mathesis.paper-targets.v1",
+  "targets": {
+    "paper-4106eb654605fcae841b5485": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let a finite graph have independent classes L and M partitioning its vertices, and let x in L satisfy the ordered seam condition H(L,{x}). For separately holomorphic face families P, Q and R on a nonempty connected open complex domain, assume the stated ordered face equation and vertical exclusion for P and Q. The faces [L 0; 0 M], [0 L; L 0] and [L {x}; 0 M] are admissible, and at least one corresponding entry of P, Q and R, respectively, vanishes on the entire ordered parameter domain.",
+          "title": "A bipartite block obstruction for hard-square face weights",
+          "value": "On a straight hard-square block, the even and odd sites supply the partition. The blocked weight has nonzero entries on the three selected admissible faces when its four parameters are nonzero. The theorem therefore excludes a separately holomorphic common-support solution family passing through that weight and also applies to the manuscript's three-leaf star example.\n\nAt a particular boundary, the two vertical constraints on the left force the internal height to be empty, and a repeated marked vertex kills every summand on the right. The resulting product vanishes for all triples. The one-variable identity theorem lets the authors choose shared parameters giving a nonzero product whenever each of the three functions has a nonzero value, yielding the global vanishing alternative.\n\nHaobo Ma and Wenlin Zhang prove the bipartite criterion. G. Ortega and E. Peña-Ancavil supply the ordered face equation, the original width-two obstruction and Question 5.2 in arXiv:2611.06780v1. The manuscript attributes a pinned Lean proof to the straight common-support corollary."
+        },
+        "zh": {
+          "statement": "设有限图的顶点由两个独立集 L 和 M 划分，且 L 中存在满足有序接缝条件 H(L,{x}) 的顶点 x。在非空连通开复域上，三个面权重族 P、Q、R 的各条目分别全纯，并满足文中的有序面方程。若 P 和 Q 满足竖直排斥规则，则三个指定面均可容许，且对应的三个条目函数中至少有一个在整个有序参数域上恒为零。",
+          "title": "硬方格面权重的二分块障碍",
+          "value": "对直线硬方格块，偶数位点和奇数位点给出所需划分。四个权重参数均非零时，给定块权重在三个指定可容许面上的条目均非零。因此，该判据排除了经过此权重的分别全纯共同支撑解族，也适用于文中的三叶星图。\n\n选定边界后，左侧的两条竖直排斥条件迫使唯一可能贡献的内部高度为空集，右侧各项则因同一列重复出现标记顶点而归零。由此得到对所有参数三元组成立的乘积恒等式。作者再用单变量全纯函数的恒等定理依次选取共享参数，证明若三个条目各自在某处非零，就会得到非零乘积，从而导出矛盾。\n\n马浩博和张文林证明了二分块判据。G. Ortega 和 E. Peña-Ancavil 在 arXiv:2611.06780v1 中给出了有序面方程、原先的宽度二障碍及问题 5.2。手稿记录的固定版本 Lean 证明覆盖直线块的共同支撑推论。"
+        }
+      },
+      "review": {
+        "boundary_cases": "The marked vertex forces L to be nonempty and makes the antecedent unrealizable on an empty graph. M has no nonemptiness requirement. The finite sum includes the empty height and all other independent subsets. At the special boundary the empty height is the sole possible contributor on the left, and its product can be zero. The right P factor vanishes even at the empty internal height because its right column contains x twice. The arbitrary boundary identity includes coincident spectral parameters. Its equality and each conclusion of exact vanishing are statements over ℂ. The analytic step uses the identity theorem on the open connected domain and finite intersections of open dense sets within that domain.",
+        "correspondence": {
+          "conclusion": "The three Admissible conjuncts use the exact face order of the theorem. They hold together with the disjunction of three assertions, each universally quantified over u and v in Ω. Each disjunct uses the corresponding family and the identically zero entry function in the displayed order.",
+          "correspondence": "In the boundary proof, substituting (0,M,{x},L,0,L) for (a,b,c,d,e,f) makes the P and Q factors on the left require g disjoint from M and L respectively. At g=0 the three factors have the target face coordinates. The R top row uses the marked seam hypothesis, and the R right column is disjoint by x∈L and the partition. The right P factor is [0 L; g {x}], so its right column fails V for every g. The analytic passage first chooses r, then p, then q by avoiding the zero sets of two nontrivial holomorphic slices at each step. This is the source justification for placing the disjunction outside the two parameter quantifiers. The straight proof and the three-leaf star passage exhibit realizations of the partition and seam premises. The equation and support passage make the constant zero families with ρ=1 a direct realization of the analytic and equation premises.",
+          "definitions": "The source's independent subsets are the elements of Height, with emptyHeight for 0 and singletonHeight x for {x}. H excludes membership of every ordered cross-pair in S. V is disjointness of the two height sets. Admissible combines H for each row and V for each column in the manuscript's top-left, top-right, bottom-left, bottom-right order. Family provides a complex entry for each ordered spectral pair and four heights.",
+          "hypotheses": "Each of P, Q and R is separately holomorphic on Ω². VerticalVanishing is imposed on P and Q and tests either column failure at every ordered pair and face. The scalar is nonzero on Ω³ and depends on p, q and r alone. The identity ranges over all six boundary heights and sums over every g on both sides. The independent partition classes are Height values whose underlying sets are disjoint and cover X. The same marked x is used in the membership, seam and face assertions. The source's straight proof realizes these graph hypotheses with the even and odd sites and x=2, and its branched example realizes them with the three leaves and the third leaf marked.",
+          "reviewer": "33ea54604b020871552b9b684912b1cf0cf38381725c99f46ee5bedf08274789",
+          "scope": "Ma and Zhang's bipartite criterion is the proposition under preparation. Ortega and Peña-Ancavil's Eq. (2.2), Theorem 4.1 and Corollary 4.2 supply the earlier equation and width-two obstruction. The manuscript's straight common-support corollary, enlarged vertical-support and fixed-role staggered applications use the criterion through additional weight conditions. In the manuscript's mixed-support case the selected R entry is already forbidden because its top row shares x, which allows the R disjunct without excluding those intertwiners. The independent-set height space and corresponding-site vertical disjointness define the treatment of heights and contact. The reported pinned declaration proves the straight corollary, and wider formalization coverage remains uncertain.",
+          "source_statement": "The selected statement is the theorem labeled thm:main, read with the definitions and hypotheses in Block support and the face equation. For a partition of the finite graph into independent sets L and M and a marked x in L with H(L,{x}), it asserts admissibility of the three displayed faces and identical vanishing of at least one corresponding entry function on Ω²."
+        },
+        "dependencies": "The target specifies a closed proposition with the pinned Lean 4.35.0 and Mathlib environment. Its singleton height uses G.loopless.irrefl x to establish independence after both members of the singleton reduce to x. Pinned elaboration and independent correspondence review remain pending for these proposal bytes. In the written proof, the finite-height reduction uses the ordered face identity credited to Ortega and Peña-Ancavil and vertical vanishing of P and Q. The global disjunction uses the one-variable holomorphic identity theorem on Ω. The manuscript reports HardSquareStraightBlockObstruction.result at revision 415b701de688bfbb9542c8583b0b16be1608eea8 for the straight common-support corollary. The finite checker covers labeled graphs on at most three vertices and paths of widths two through sixteen at the support-calculation level. The supplied source leaves broader prior formalization coverage uncertain.",
+        "domains": "X ranges over finite vertex types with a simple graph. Each ordinary finite graph in the source has such a presentation, with each independent subset represented by a finite set. S is any subset of the ordered product X × X. The complex spectral domain Ω is nonempty, open and connected. The Lean functions have ambient complex arguments, with each condition and conclusion restricted to Ω² or Ω³ as appropriate. An Ω-defined family or multiplier can be extended arbitrarily away from the relevant product. For each fixed coordinate in Ω, complex differentiability on the open set expresses the corresponding one-variable holomorphy condition.",
+        "evidence": {
+          "audit_sha256": "cf799a152835e2a5e5ab5c94ea478b1f4bdc6d1939802645877f1df57d7a4fba",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b5b2b2ef4384a744cf43a87e1558264b7c2d88b1a8228efae6ea05d71ab72aec"
+        },
+        "nonvacuity": "The straight-corollary proof says to use the path on sites 1 through k with seam {(k,1)}, even sites L, odd sites M and x=2, and that x is outside the seam's target. The following paragraph explicitly extends this construction to width two and gives the three-leaf star with L the leaves, the seam an ordered pair of distinct leaves and x the third leaf. On the star the center is M and H(L,L) fails while H(L,{x}) holds. In the face-equation passage, substituting the identically zero complex families and constant ρ=1 makes both sums zero for every boundary and gives separately holomorphic entries satisfying vertical vanishing. This substitution works on any allowed Ω for each of the cited choices. The straight-corollary statement and proof give a complementary obstruction witness: A, B, C and D are nonzero and their occupation-count powers make all three selected entries nonzero on the admissible faces, so such a blocked weight cannot occur in a solution family at a parameter pair.",
+        "preparer": "f55ec09471d54d89afdb5e47eb474c2f83e299b35e6a3c74c3ef2d4593966149",
+        "reviewer": "33ea54604b020871552b9b684912b1cf0cf38381725c99f46ee5bedf08274789",
+        "source_sha256": "5bc544998eabe349e125d3aea10f93c3befb349a6a18d017887ca00da85e6bab",
+        "target_digest": "955570b1d94172e5e83bc5cf75ead42574c09bcdd305aeb1c8b2c557018f2830"
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "abstract: bytes 1181..1655 sha256 e8ee4f6f9fbe4fac8f0511ff8084be476a6de7575f737c60feb87300a52592d6; analytic_proof: bytes 4367..4829 sha256 1d815795d88a36d3cef7574a9728654c64eb772995099cf226719172d643a248; applications_scope: bytes 5481..6348 sha256 a635f1a1fb5f931b4627b08c415f146eb323da2ecc0bc566025dd7f3a311f748; authors: bytes 961..1110 sha256 4bb2fc133cad013ce9260658171a8b98b30fe5bcb9875a4742c0af146d825bcf; boundary_proof: bytes 3766..4365 sha256 8f7905e7b60a2a92f0987695e10f86dbefb1c4f8862fd2845cbc93a7031cc1f4; face_equation: bytes 2571..3335 sha256 3b4c391192213a48b07836e00d528e77f0f88b1adcff04e28ee0088727a6faaa; notation: bytes 788..872 sha256 707752fd572f45065dd505a062dc6461d0f7f6b1fde4b3a35f7ca108ddf63780; prior_obstruction: bytes 1718..2042 sha256 26fd78a7383cf89c74728f35519cc8bfbd100107c9ddefd883d715f1a792a97a; proof_coverage: bytes 6378..6910 sha256 3e8a926e50be92edcd870475a294722ef96f07d18337160b332850e1eec53263; source_reference: bytes 6939..7135 sha256 d0ce1a9f2e3abf2d439b2e791dc03468523b023c4b7c87dae60bde75380416d0; straight_example: bytes 5223..5467 sha256 baafad6fa650ed543ea8b71668b54089e557c9a7403c16b03b3646ff9b2f24bc; straight_statement: bytes 4881..5191 sha256 5b25b95e3e0e2a27e995c1a305787cb467c0b4fdac628f8be5a2b742a16c344b; support: bytes 2044..2569 sha256 51b5933107f9f1b6bcb03e01b993d01358422bea8a3c5a838835106a34b55215; theorem: bytes 3403..3736 sha256 a9c85b2c99c608947e7658c521bce83a960d04a573c0f0541dbc7c487939189c",
+        "path": "versions/v3/manuscript/note.tex",
+        "prior_credit": "{\"work\":\"ortega-pena-ancavil-2026-question-5-2-straight\",\"version\":3,\"authors\":[{\"affiliation\":\"ChronoAI Pte Ltd, Singapore\",\"name\":\"Haobo Ma\"},{\"affiliation\":\"National University of Singapore; ChronoAI Pte Ltd, Singapore\",\"name\":\"Wenlin Zhang\"}],\"doi\":\"10.5281/zenodo.24660921\",\"concept_doi\":\"10.5281/zenodo.24660920\",\"license\":\"CC-BY-4.0\",\"source\":{\"bytes\":6338,\"sha256\":\"6553e2abf27bc0279112003037a549220b8f3da84dd7a1f5b791a30c1222f2fc\",\"url\":\"/api/v1/collected-papers/ortega-pena-ancavil-2026-question-5-2-straight/files/source?version=3\"}}",
+        "revision": "1d985ca0fa4fd31bf5101ee044b8acfbf237a827",
+        "sha256": "5bc544998eabe349e125d3aea10f93c3befb349a6a18d017887ca00da85e6bab"
+      },
+      "state": "ready",
+      "target_digest": "955570b1d94172e5e83bc5cf75ead42574c09bcdd305aeb1c8b2c557018f2830"
+    }
+  }
 }
